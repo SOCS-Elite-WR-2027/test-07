@@ -4,7 +4,7 @@
 > **Platform:** Android (Flutter)  
 > **Latest Release:** `v1.0.0` — `apk/<AppName>.apk`  
 > **Status:** `<Completed / Prototype / In Progress>`
-
+ 
 ---
 
 ## Description
