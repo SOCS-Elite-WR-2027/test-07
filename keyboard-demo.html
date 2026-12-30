@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consent-based keyboard demo</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}
+.notice{background:#fff4d6;padding:14px;border-radius:10px}
+textarea{width:100%;min-height:130px;font:16px monospace;padding:12px;box-sizing:border-box}
+</style></head>
+<body>
+<h1>Keyboard input demonstration</h1>
+<p class="notice"><b>Privacy:</b> This page only observes keys typed while this page is focused. It does not capture system-wide keystrokes, run in the background, or transmit/store your input.</p>
+<label for="typing">Type here to test keyboard events:</label>
+<textarea id="typing"></textarea>
+<p>Last key: <strong id="last">None</strong></p>
+<p>Event count: <strong id="count">0</strong></p>
+<script>
+let count=0;
+document.getElementById('typing').addEventListener('keydown',e=>{
+  count++;
+  document.getElementById('last').textContent=e.key===' '?'Space':e.key;
+  document.getElementById('count').textContent=String(count);
+});
+</script></body></html>
